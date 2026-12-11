@@ -13,7 +13,7 @@ Each capture is fixed in Git. The latest one determines the starting week for a 
 
 ## 1. Build the project
 
-Use Git, PowerShell 7.1+ (`pwsh`) and the .NET SDK specified in [global.json](../global.json). Run the following in PowerShell. If you downloaded a ZIP or cloned your fork, start at its repository root and skip the first two lines. Open subsequent terminals at that same root.
+Install Git, PowerShell 7.1+ (`pwsh`) and **.NET SDK 10.0.401**. You can install that SDK alongside newer versions. Run the following in PowerShell. If you downloaded a ZIP or cloned your fork, start at its repository root and skip the first two lines. Open subsequent terminals at that same root. [.NET 10 SDK downloads](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) · [SDK pin](../global.json)
 
 ```powershell
 git clone https://github.com/bhaydin/demo-agentops.git

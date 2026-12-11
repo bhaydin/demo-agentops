@@ -4,7 +4,7 @@ Two versions of Coach both said “start Metcalf.” One checked the injury repo
 
 ## Try it on your machine
 
-Install Git and the .NET SDK specified in [global.json](global.json) (10.0.401, or a compatible patch in the 10.0.4xx band). The initial restore downloads the pinned packages from NuGet. The following exercise runs locally on Windows, macOS, or Linux with the SDK and those packages. It uses bundled data and requires no Azure subscription, league login, or API key.
+Install Git and **.NET SDK 10.0.401**. You can install this version alongside other SDKs. The first restore downloads the pinned packages from NuGet. The exercise runs locally on Windows, macOS, or Linux with the SDK and those packages. It uses bundled data and requires no Azure subscription, league login, or API key. [.NET 10 SDK downloads](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) · [SDK pin](global.json)
 
 ```shell
 git clone https://github.com/bhaydin/demo-agentops.git
