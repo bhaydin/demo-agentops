@@ -89,10 +89,17 @@ public sealed partial class MeetingPrepBrief
                     current.Add(Bullet(text, isSources));
                 }
             }
-            else if (current.Count > 0 && char.IsWhiteSpace(raw, 0))
+            else if (!NothingToReport().IsMatch(line.Trim()))
             {
-                // A wrapped line belongs to the bullet above it.
-                current[^1] = Bullet(current[^1].Text + " " + line.Trim(), isSources);
+                if (current.Count > 0 && char.IsWhiteSpace(raw, 0))
+                {
+                    // A wrapped line belongs to the bullet above it.
+                    current[^1] = Bullet(current[^1].Text + " " + line.Trim(), isSources);
+                }
+                else
+                {
+                    current.Add(Bullet(line.Trim(), isSources));
+                }
             }
         }
 
