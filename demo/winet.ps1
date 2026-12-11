@@ -222,12 +222,13 @@ try {
             if (-not $Version) { throw 'eval needs -Version (v1.1 or v2). The evaluation never runs on a default.' }
             if (-not $Run) { throw 'eval needs -Run, a label for the report (control, regression, recovery, rehearsal1-control, ...).' }
             $saved = @{}
-            foreach ($name in 'FOUNDRY_PROJECT_ENDPOINT', 'WORKPLACE_EVAL', 'WORKPLACE_PROMPT_VERSION', 'WORKPLACE_EVAL_RUN') { $saved[$name] = [Environment]::GetEnvironmentVariable($name) }
+            foreach ($name in 'FOUNDRY_PROJECT_ENDPOINT', 'WORKPLACE_EVAL', 'WORKPLACE_PROMPT_VERSION', 'WORKPLACE_EVAL_RUN', 'WORKPLACE_EVAL_MODEL') { $saved[$name] = [Environment]::GetEnvironmentVariable($name) }
             try {
                 $env:FOUNDRY_PROJECT_ENDPOINT = $Endpoint
                 $env:WORKPLACE_EVAL = '1'
                 $env:WORKPLACE_PROMPT_VERSION = $Version
                 $env:WORKPLACE_EVAL_RUN = $Run
+                $env:WORKPLACE_EVAL_MODEL = 'gpt-5.4'
                 Write-Step "evaluation: meetingprep-$Version, run '$Run', Replay, gpt-5.4, judge-v2, eight cases"
                 Write-Host '  dotnet test tests/Swankers.Evals -c Release --no-build --filter "FullyQualifiedName~MeetingPrepEvals"' -ForegroundColor Gray
                 $startedUtc = [DateTime]::UtcNow
