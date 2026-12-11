@@ -6,6 +6,8 @@ Claim a phase by writing your agent name after "Owner:".
 
 Priority if time runs short: evals and the reset script are never cut. The web app degrades to the Foundry playground plus the ticker endpoint.
 
+CI locked restore SDK pin fix — Owner: Copilot.
+
 Next deadline: WI.NET talk, Wed Oct 7, 2026. Its plan is the workstream directly below. The Summit phases, their evidence, and their open rehearsal items further down are unchanged and do not block it.
 
 ## WI.NET / WorkplaceMeetingPrep workstream (planned 2026-10-04)
