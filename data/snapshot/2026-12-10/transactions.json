@@ -8,56 +8,6 @@
     "playerIds": []
   },
   {
-    "sequence": 2,
-    "timestampUtc": "2026-12-10T00:28:36+00:00",
-    "type": "Add",
-    "franchiseId": "0001",
-    "description": "Added 1; Dropped 17047_0000",
-    "playerIds": [
-      "1",
-      "17047_0000"
-    ]
-  },
-  {
-    "sequence": 3,
-    "timestampUtc": "2026-12-10T00:28:55+00:00",
-    "type": "Add",
-    "franchiseId": "0001",
-    "description": "Added 1; Dropped 17047_0000, 17082_0000",
-    "playerIds": [
-      "1",
-      "17047_0000",
-      "17082_0000"
-    ]
-  },
-  {
-    "sequence": 4,
-    "timestampUtc": "2026-12-10T00:29:05+00:00",
-    "type": "Add",
-    "franchiseId": "0001",
-    "description": "Added 1; Dropped 17047_0000, 17082_0000, 16678_0000",
-    "playerIds": [
-      "1",
-      "17047_0000",
-      "17082_0000",
-      "16678_0000"
-    ]
-  },
-  {
-    "sequence": 5,
-    "timestampUtc": "2026-12-10T00:29:24+00:00",
-    "type": "Add",
-    "franchiseId": "0001",
-    "description": "Added 1; Dropped 17047_0000, 17082_0000, 16678_0000, 16432_0000",
-    "playerIds": [
-      "1",
-      "17047_0000",
-      "17082_0000",
-      "16678_0000",
-      "16432_0000"
-    ]
-  },
-  {
     "sequence": 6,
     "timestampUtc": "2026-12-10T01:00:00+00:00",
     "type": "Unknown",

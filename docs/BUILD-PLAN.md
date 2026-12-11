@@ -1012,6 +1012,7 @@ Not done, by design: browser automation of the interactive circuit (chat, pollin
 
 ## Phase 7: Demo hardening (Wed)
 
+- [x] Transaction capture review correction (Copilot): exclude unresolved add/drop records and verify the published snapshot.
 - [x] Football attendee materials prepared for PR review (2026-12-11, Codex). Verified a fresh local simulation serves Week 14 and the two published receiver projections. All nine [workshop tests](../tests/Swankers.Evals/README.md) passed without a model. The [attendee lab](../demo/AgentOpsRunbook.md) includes the recorded Week 4 release decision and optional steps for an attendee’s own Foundry project.
 
 Owner: maintainer, with Claude Code (reset and stage scripts, runbook, technical rehearsal)

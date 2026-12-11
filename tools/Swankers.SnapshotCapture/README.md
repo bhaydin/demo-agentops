@@ -23,3 +23,5 @@ dotnet run --project tools/Swankers.SnapshotCapture -- --KeyVault:Uri <vault-uri
 
 After a capture, spot-check `data/snapshot/<id>/franchises.json`: every name should be a
 display name you chose, plus The Fleecers.
+Add/drop records with missing or unresolved player IDs are excluded as whole records, and
+the capture logs their count; inspect the source if omissions need investigation.
