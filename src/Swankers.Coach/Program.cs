@@ -58,10 +58,11 @@ if (options.Scenario == CoachScenarios.Workplace)
 {
     // Isolation is decided from the command line and environment before the host loads anything
     // else; a scenario chosen by some other configuration source would run without it.
-    if (!isolation.Applies && !FoundryEnvironment.IsHosted)
+    if (!FoundryEnvironment.IsHosted &&
+        WorkplaceIsolation.For(configuration, WorkplaceIsolation.DefaultStateBase, hosted: false) != isolation)
     {
         throw new InvalidOperationException(
-            "Coach:Scenario=workplace must be set on the command line or in the environment, so that its state and telemetry isolation is applied before the host starts.");
+            "The workplace state isolation does not match the loaded configuration. Set Coach:Scenario, Coach:PromptVersion, Workplace:Mode, and Workplace:StateRoot consistently on the command line or in the environment before the host starts.");
     }
 
     // WorkplaceMeetingPrep needs none of the football stack: no MCP credential, no league MCP
