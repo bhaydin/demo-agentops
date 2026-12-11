@@ -163,7 +163,7 @@ try {
             foreach ($port in $DashboardPort, $OtlpPort, $CoachPort) { if (Test-PortFree $port) { Write-Ok "port $port free" } else { Write-Note "port $port in use (dashboard or Coach already running?)" } }
 
             Write-Step 'state and reports'
-            $roots = Get-ChildItem (Join-Path $env:USERPROFILE '.agentserver/scenarios') -Directory -Filter 'workplace-*' -ErrorAction SilentlyContinue
+            $roots = Get-ChildItem (Join-Path $HOME '.agentserver/scenarios') -Directory -Filter 'workplace-*' -ErrorAction SilentlyContinue
             if ($roots) { Write-Note ("workplace state present: {0}  (pwsh demo/winet.ps1 reset clears it)" -f (($roots | ForEach-Object { $_.Name }) -join ', ')) } else { Write-Ok 'no workplace state roots (fresh)' }
             foreach ($v in 'v1.1', 'v2') {
                 $latest = Get-LatestReport $v
@@ -173,7 +173,7 @@ try {
 
         'reset' {
             Write-Step 'workplace state'
-            $base = Join-Path $env:USERPROFILE '.agentserver/scenarios'
+            $base = Join-Path $HOME '.agentserver/scenarios'
             $roots = Get-ChildItem $base -Directory -Filter 'workplace-*' -ErrorAction SilentlyContinue
             foreach ($root in $roots) { [IO.Directory]::Delete($root.FullName, $true); Write-Ok "removed $($root.FullName)" }
             if (-not $roots) { Write-Ok "nothing to remove under $base" }
