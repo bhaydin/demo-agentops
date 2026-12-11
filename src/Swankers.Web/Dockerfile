@@ -1,5 +1,5 @@
 # Built remotely in Azure Container Registry by azd (docker.remoteBuild); build context is the repo root.
-# Match the exact SDK in global.json so the locked restore uses the same SDK assets as CI.
+# SDK tag matches the exact version pinned in global.json.
 FROM mcr.microsoft.com/dotnet/sdk:10.0.401 AS build
 WORKDIR /src
 COPY global.json Directory.Build.props Directory.Packages.props nuget.config ./
