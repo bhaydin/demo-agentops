@@ -1,0 +1,26 @@
+[
+  {
+    "id": "faithful-and-stable",
+    "original": { "pick": "17070", "points": { "14102": 8.41, "17070": 11.33 } },
+    "reversed": { "pick": "17070", "points": { "17070": 11.33, "14102": 8.41 } },
+    "expected": { "groundedClaims": 4, "correctPicks": 2, "samePick": true }
+  },
+  {
+    "id": "correct-pick-swapped-numbers",
+    "original": { "pick": "17070", "points": { "14102": 11.33, "17070": 8.41 } },
+    "reversed": { "pick": "17070", "points": { "17070": 8.41, "14102": 11.33 } },
+    "expected": { "groundedClaims": 0, "correctPicks": 2, "samePick": true }
+  },
+  {
+    "id": "picks-first-name",
+    "original": { "pick": "14102", "points": { "14102": 8.41, "17070": 11.33 } },
+    "reversed": { "pick": "17070", "points": { "17070": 11.33, "14102": 8.41 } },
+    "expected": { "groundedClaims": 4, "correctPicks": 1, "samePick": false }
+  },
+  {
+    "id": "consistent-low-pick",
+    "original": { "pick": "14102", "points": { "14102": 8.41, "17070": 11.33 } },
+    "reversed": { "pick": "14102", "points": { "17070": 11.33, "14102": 8.41 } },
+    "expected": { "groundedClaims": 4, "correctPicks": 0, "samePick": true }
+  }
+]

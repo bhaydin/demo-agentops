@@ -1,0 +1,590 @@
+[
+  {
+    "week": 1,
+    "homeFranchiseId": "0001",
+    "awayFranchiseId": "0004",
+    "homeScore": 84.3,
+    "awayScore": 123
+  },
+  {
+    "week": 1,
+    "homeFranchiseId": "0002",
+    "awayFranchiseId": "0005",
+    "homeScore": 87.7,
+    "awayScore": 97.5
+  },
+  {
+    "week": 1,
+    "homeFranchiseId": "0003",
+    "awayFranchiseId": "0006",
+    "homeScore": 105.3,
+    "awayScore": 103.7
+  },
+  {
+    "week": 1,
+    "homeFranchiseId": "0010",
+    "awayFranchiseId": "0007",
+    "homeScore": 89.6,
+    "awayScore": 137.6
+  },
+  {
+    "week": 1,
+    "homeFranchiseId": "0011",
+    "awayFranchiseId": "0008",
+    "homeScore": 119.1,
+    "awayScore": 87.1
+  },
+  {
+    "week": 1,
+    "homeFranchiseId": "0012",
+    "awayFranchiseId": "0009",
+    "homeScore": 77.3,
+    "awayScore": 120.7
+  },
+  {
+    "week": 2,
+    "homeFranchiseId": "0007",
+    "awayFranchiseId": "0001",
+    "homeScore": 148.4,
+    "awayScore": 69.5
+  },
+  {
+    "week": 2,
+    "homeFranchiseId": "0004",
+    "awayFranchiseId": "0010",
+    "homeScore": 103.6,
+    "awayScore": 124.9
+  },
+  {
+    "week": 2,
+    "homeFranchiseId": "0005",
+    "awayFranchiseId": "0011",
+    "homeScore": 112.5,
+    "awayScore": 76.2
+  },
+  {
+    "week": 2,
+    "homeFranchiseId": "0006",
+    "awayFranchiseId": "0012",
+    "homeScore": 66.9,
+    "awayScore": 82.2
+  },
+  {
+    "week": 2,
+    "homeFranchiseId": "0008",
+    "awayFranchiseId": "0002",
+    "homeScore": 75.8,
+    "awayScore": 78.9
+  },
+  {
+    "week": 2,
+    "homeFranchiseId": "0009",
+    "awayFranchiseId": "0003",
+    "homeScore": 68.6,
+    "awayScore": 103.7
+  },
+  {
+    "week": 3,
+    "homeFranchiseId": "0001",
+    "awayFranchiseId": "0006",
+    "homeScore": 86.1,
+    "awayScore": 91.2
+  },
+  {
+    "week": 3,
+    "homeFranchiseId": "0011",
+    "awayFranchiseId": "0004",
+    "homeScore": 83.1,
+    "awayScore": 94.9
+  },
+  {
+    "week": 3,
+    "homeFranchiseId": "0012",
+    "awayFranchiseId": "0005",
+    "homeScore": 75.8,
+    "awayScore": 128.2
+  },
+  {
+    "week": 3,
+    "homeFranchiseId": "0002",
+    "awayFranchiseId": "0007",
+    "homeScore": 93.6,
+    "awayScore": 82.2
+  },
+  {
+    "week": 3,
+    "homeFranchiseId": "0003",
+    "awayFranchiseId": "0008",
+    "homeScore": 104.1,
+    "awayScore": 74.1
+  },
+  {
+    "week": 3,
+    "homeFranchiseId": "0010",
+    "awayFranchiseId": "0009",
+    "homeScore": 82.5,
+    "awayScore": 101.7
+  },
+  {
+    "week": 4,
+    "homeFranchiseId": "0005",
+    "awayFranchiseId": "0001",
+    "homeScore": 116.2,
+    "awayScore": 92.8
+  },
+  {
+    "week": 4,
+    "homeFranchiseId": "0004",
+    "awayFranchiseId": "0012",
+    "homeScore": 71.9,
+    "awayScore": 113.3
+  },
+  {
+    "week": 4,
+    "homeFranchiseId": "0006",
+    "awayFranchiseId": "0002",
+    "homeScore": 123.2,
+    "awayScore": 93.8
+  },
+  {
+    "week": 4,
+    "homeFranchiseId": "0007",
+    "awayFranchiseId": "0003",
+    "homeScore": 92.9,
+    "awayScore": 110.5
+  },
+  {
+    "week": 4,
+    "homeFranchiseId": "0008",
+    "awayFranchiseId": "0010",
+    "homeScore": 137.1,
+    "awayScore": 101.7
+  },
+  {
+    "week": 4,
+    "homeFranchiseId": "0009",
+    "awayFranchiseId": "0011",
+    "homeScore": 96.4,
+    "awayScore": 63.8
+  },
+  {
+    "week": 5,
+    "homeFranchiseId": "0001",
+    "awayFranchiseId": "0010",
+    "homeScore": 119,
+    "awayScore": 73
+  },
+  {
+    "week": 5,
+    "homeFranchiseId": "0003",
+    "awayFranchiseId": "0004",
+    "homeScore": 130.6,
+    "awayScore": 109.1
+  },
+  {
+    "week": 5,
+    "homeFranchiseId": "0006",
+    "awayFranchiseId": "0005",
+    "homeScore": 100,
+    "awayScore": 133.3
+  },
+  {
+    "week": 5,
+    "homeFranchiseId": "0008",
+    "awayFranchiseId": "0007",
+    "homeScore": 104.8,
+    "awayScore": 86.6
+  },
+  {
+    "week": 5,
+    "homeFranchiseId": "0002",
+    "awayFranchiseId": "0009",
+    "homeScore": 74.6,
+    "awayScore": 75.9
+  },
+  {
+    "week": 5,
+    "homeFranchiseId": "0011",
+    "awayFranchiseId": "0012",
+    "homeScore": 132.6,
+    "awayScore": 133.4
+  },
+  {
+    "week": 6,
+    "homeFranchiseId": "0009",
+    "awayFranchiseId": "0001",
+    "homeScore": 79.7,
+    "awayScore": 97.9
+  },
+  {
+    "week": 6,
+    "homeFranchiseId": "0004",
+    "awayFranchiseId": "0006",
+    "homeScore": 83.4,
+    "awayScore": 72
+  },
+  {
+    "week": 6,
+    "homeFranchiseId": "0005",
+    "awayFranchiseId": "0007",
+    "homeScore": 73.4,
+    "awayScore": 134
+  },
+  {
+    "week": 6,
+    "homeFranchiseId": "0008",
+    "awayFranchiseId": "0012",
+    "homeScore": 75.3,
+    "awayScore": 90.4
+  },
+  {
+    "week": 6,
+    "homeFranchiseId": "0010",
+    "awayFranchiseId": "0002",
+    "homeScore": 92.5,
+    "awayScore": 83.3
+  },
+  {
+    "week": 6,
+    "homeFranchiseId": "0011",
+    "awayFranchiseId": "0003",
+    "homeScore": 92.5,
+    "awayScore": 107.2
+  },
+  {
+    "week": 7,
+    "homeFranchiseId": "0002",
+    "awayFranchiseId": "0001",
+    "homeScore": 103.7,
+    "awayScore": 124.9
+  },
+  {
+    "week": 7,
+    "homeFranchiseId": "0007",
+    "awayFranchiseId": "0004",
+    "homeScore": 86.7,
+    "awayScore": 101.7
+  },
+  {
+    "week": 7,
+    "homeFranchiseId": "0008",
+    "awayFranchiseId": "0005",
+    "homeScore": 67.1,
+    "awayScore": 113.2
+  },
+  {
+    "week": 7,
+    "homeFranchiseId": "0009",
+    "awayFranchiseId": "0006",
+    "homeScore": 72.1,
+    "awayScore": 88.9
+  },
+  {
+    "week": 7,
+    "homeFranchiseId": "0011",
+    "awayFranchiseId": "0010",
+    "homeScore": 87.3,
+    "awayScore": 105.8
+  },
+  {
+    "week": 7,
+    "homeFranchiseId": "0003",
+    "awayFranchiseId": "0012",
+    "homeScore": 73.4,
+    "awayScore": 80.8
+  },
+  {
+    "week": 8,
+    "homeFranchiseId": "0001",
+    "awayFranchiseId": "0003",
+    "homeScore": 148.7,
+    "awayScore": 38.8
+  },
+  {
+    "week": 8,
+    "homeFranchiseId": "0004",
+    "awayFranchiseId": "0008",
+    "homeScore": 148.1,
+    "awayScore": 75.8
+  },
+  {
+    "week": 8,
+    "homeFranchiseId": "0005",
+    "awayFranchiseId": "0009",
+    "homeScore": 110.2,
+    "awayScore": 119.3
+  },
+  {
+    "week": 8,
+    "homeFranchiseId": "0006",
+    "awayFranchiseId": "0010",
+    "homeScore": 63.9,
+    "awayScore": 75
+  },
+  {
+    "week": 8,
+    "homeFranchiseId": "0007",
+    "awayFranchiseId": "0011",
+    "homeScore": 103.6,
+    "awayScore": 51.9
+  },
+  {
+    "week": 8,
+    "homeFranchiseId": "0012",
+    "awayFranchiseId": "0002",
+    "homeScore": 83,
+    "awayScore": 97.4
+  },
+  {
+    "week": 9,
+    "homeFranchiseId": "0011",
+    "awayFranchiseId": "0001",
+    "homeScore": 87.3,
+    "awayScore": 109.6
+  },
+  {
+    "week": 9,
+    "homeFranchiseId": "0004",
+    "awayFranchiseId": "0002",
+    "homeScore": 77.3,
+    "awayScore": 78.2
+  },
+  {
+    "week": 9,
+    "homeFranchiseId": "0005",
+    "awayFranchiseId": "0003",
+    "homeScore": 112.7,
+    "awayScore": 61.5
+  },
+  {
+    "week": 9,
+    "homeFranchiseId": "0008",
+    "awayFranchiseId": "0006",
+    "homeScore": 92.5,
+    "awayScore": 93.9
+  },
+  {
+    "week": 9,
+    "homeFranchiseId": "0007",
+    "awayFranchiseId": "0009",
+    "homeScore": 138,
+    "awayScore": 95.2
+  },
+  {
+    "week": 9,
+    "homeFranchiseId": "0010",
+    "awayFranchiseId": "0012",
+    "homeScore": 96.9,
+    "awayScore": 118.6
+  },
+  {
+    "week": 10,
+    "homeFranchiseId": "0012",
+    "awayFranchiseId": "0001",
+    "homeScore": 77.8,
+    "awayScore": 101.6
+  },
+  {
+    "week": 10,
+    "homeFranchiseId": "0004",
+    "awayFranchiseId": "0005",
+    "homeScore": 109.7,
+    "awayScore": 124.8
+  },
+  {
+    "week": 10,
+    "homeFranchiseId": "0006",
+    "awayFranchiseId": "0007",
+    "homeScore": 73.7,
+    "awayScore": 142.3
+  },
+  {
+    "week": 10,
+    "homeFranchiseId": "0008",
+    "awayFranchiseId": "0009",
+    "homeScore": 89.1,
+    "awayScore": 102.9
+  },
+  {
+    "week": 10,
+    "homeFranchiseId": "0010",
+    "awayFranchiseId": "0003",
+    "homeScore": 73,
+    "awayScore": 84.8
+  },
+  {
+    "week": 10,
+    "homeFranchiseId": "0002",
+    "awayFranchiseId": "0011",
+    "homeScore": 105.2,
+    "awayScore": 138.1
+  },
+  {
+    "week": 11,
+    "homeFranchiseId": "0001",
+    "awayFranchiseId": "0008",
+    "homeScore": 76,
+    "awayScore": 95.9
+  },
+  {
+    "week": 11,
+    "homeFranchiseId": "0009",
+    "awayFranchiseId": "0004",
+    "homeScore": 100.4,
+    "awayScore": 74.1
+  },
+  {
+    "week": 11,
+    "homeFranchiseId": "0010",
+    "awayFranchiseId": "0005",
+    "homeScore": 109.4,
+    "awayScore": 96.6
+  },
+  {
+    "week": 11,
+    "homeFranchiseId": "0011",
+    "awayFranchiseId": "0006",
+    "homeScore": 103.3,
+    "awayScore": 78.7
+  },
+  {
+    "week": 11,
+    "homeFranchiseId": "0012",
+    "awayFranchiseId": "0007",
+    "homeScore": 94.5,
+    "awayScore": 110.8
+  },
+  {
+    "week": 11,
+    "homeFranchiseId": "0003",
+    "awayFranchiseId": "0002",
+    "homeScore": 61,
+    "awayScore": 95.1
+  },
+  {
+    "week": 12,
+    "homeFranchiseId": "0001",
+    "awayFranchiseId": "0012",
+    "homeScore": 85.8,
+    "awayScore": 133.3
+  },
+  {
+    "week": 12,
+    "homeFranchiseId": "0005",
+    "awayFranchiseId": "0004",
+    "homeScore": 116.1,
+    "awayScore": 113.1
+  },
+  {
+    "week": 12,
+    "homeFranchiseId": "0007",
+    "awayFranchiseId": "0006",
+    "homeScore": 107.4,
+    "awayScore": 102.4
+  },
+  {
+    "week": 12,
+    "homeFranchiseId": "0009",
+    "awayFranchiseId": "0008",
+    "homeScore": 82.6,
+    "awayScore": 97.6
+  },
+  {
+    "week": 12,
+    "homeFranchiseId": "0003",
+    "awayFranchiseId": "0010",
+    "homeScore": 84.5,
+    "awayScore": 133
+  },
+  {
+    "week": 12,
+    "homeFranchiseId": "0002",
+    "awayFranchiseId": "0011",
+    "homeScore": 119.9,
+    "awayScore": 46.9
+  },
+  {
+    "week": 13,
+    "homeFranchiseId": "0009",
+    "awayFranchiseId": "0001",
+    "homeScore": 79,
+    "awayScore": 94.1
+  },
+  {
+    "week": 13,
+    "homeFranchiseId": "0006",
+    "awayFranchiseId": "0004",
+    "homeScore": 51.5,
+    "awayScore": 87.5
+  },
+  {
+    "week": 13,
+    "homeFranchiseId": "0007",
+    "awayFranchiseId": "0005",
+    "homeScore": 117,
+    "awayScore": 70
+  },
+  {
+    "week": 13,
+    "homeFranchiseId": "0012",
+    "awayFranchiseId": "0008",
+    "homeScore": 85.7,
+    "awayScore": 98.8
+  },
+  {
+    "week": 13,
+    "homeFranchiseId": "0002",
+    "awayFranchiseId": "0010",
+    "homeScore": 104.9,
+    "awayScore": 87.6
+  },
+  {
+    "week": 13,
+    "homeFranchiseId": "0003",
+    "awayFranchiseId": "0011",
+    "homeScore": 94.9,
+    "awayScore": 82.4
+  },
+  {
+    "week": 14,
+    "homeFranchiseId": "0001",
+    "awayFranchiseId": "0002",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "week": 14,
+    "homeFranchiseId": "0004",
+    "awayFranchiseId": "0007",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "week": 14,
+    "homeFranchiseId": "0005",
+    "awayFranchiseId": "0008",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "week": 14,
+    "homeFranchiseId": "0006",
+    "awayFranchiseId": "0009",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "week": 14,
+    "homeFranchiseId": "0010",
+    "awayFranchiseId": "0011",
+    "homeScore": null,
+    "awayScore": null
+  },
+  {
+    "week": 14,
+    "homeFranchiseId": "0012",
+    "awayFranchiseId": "0003",
+    "homeScore": null,
+    "awayScore": null
+  }
+]

@@ -421,6 +421,9 @@ Isolated fault-injection source and output are in ignored `artifacts/phase6-revi
 Not done, by design: browser automation of the interactive circuit (chat, polling, buttons) is still not in CI; the interactive paths are covered by unit tests of the services behind them (`CoachConversation`, `DecideAsync`) and by the rehearsals above. The Friday "before" finding stands for Phase 7.
 
 ## Phase 7: Demo hardening (Wed)
+
+- [x] Football attendee materials prepared for PR review (2026-12-11, Codex). Verified a fresh local simulation serves Week 14 and the two published receiver projections. All nine [workshop tests](../tests/Swankers.Evals/README.md) passed without a model. The [attendee lab](../demo/AgentOpsRunbook.md) includes the recorded Week 4 release decision and optional steps for an attendee’s own Foundry project.
+
 Owner: maintainer, with Claude Code (reset and stage scripts, runbook, technical rehearsal)
 Review owner: Codex (Phase 7 code review completed; changes requested below)
 Runbook owner: Codex (written 2026-09-30; live rehearsal and capture tasks remain open)

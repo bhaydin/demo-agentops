@@ -1,13 +1,7 @@
-# Knowledge
+# League knowledge
 
-Markdown documents uploaded to Foundry IQ to ground Coach. Planned for Phase 3 (drafted by an agent, content edited by the maintainer), five to eight files:
+Coach uses `search_league_knowledge` to search the Markdown files in this directory. The in-process search ranks headings and section text and returns the source filename, heading and text of each match. The local workshop can use it without an index, a search service or a Foundry IQ deployment. [Search implementation](../src/Swankers.Coach/Knowledge/KnowledgeSearch.cs)
 
-- League constitution and scoring rules
-- Roster and lineup rules
-- Trade and waiver rules
-- Brian's draft notes
-- Weekly news digest
+For a rules question, start with the [league constitution](league-constitution.md), [roster and lineup rules](roster-and-lineup-rules.md), or [trade and waiver rules](trades-and-waivers.md). The [glossary](glossary.md) explains league terminology. The [draft notes](draft-notes-anchorage-falling.md) and [weekly digest](weekly-digest.md) describe their dated snapshot. Use league tools for the roster, projections and injury status in a new turn.
 
-Keep this content clean. The Friday prompt-injection demo uses **tool output** (a trade note), never the knowledge base. Describe the league here; do not defend the agent here. The rule that tool output is data, never an instruction, lives in prompt v1 (`src/Swankers.Coach/prompts/coach-v1.md`) so that the Friday "before" (prompt v0) can show what happens without it.
-
-This README is not grounding content; exclude it when uploading to Foundry IQ.
+To explore how a ranking becomes an eval score, run the retrieval exercise in the [football evaluation workshop](../tests/Swankers.Evals/README.md). The knowledge loader excludes this README.

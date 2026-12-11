@@ -1,19 +1,16 @@
 # Swankers.AgentDeploy
 
+This tool is for operators with their own prepared Microsoft Foundry project or access to the presenter deployment. Attendees can run the local league and eval workshop from a clone. [Attendee lab](../../demo/AgentOpsRunbook.md)
+
 Publishes `src/Swankers.Coach` and deploys it to the shared Microsoft Foundry project as a
 **hosted agent** (code bundle: `dotnet_10` runtime, `dependency_resolution: bundled`). No
 container image is involved, so it works from the maintainer's ARM64 machine without Docker.
 
-Every `create` makes a new immutable version. The agent endpoint routes 100% of traffic to
-one version at a time; `route` moves it. That is the Thursday rollback.
+Every `create` makes a new immutable version. The agent endpoint routes 100% of traffic to one version at a time. To inspect your own deployment, use `list` with your project endpoint. Record the active version IDs before you demonstrate a route change. Each ID belongs to that project. [Hosted walkthrough](../../demo/AgentOpsLiveGuide.md)
 
-```
-pwsh tools/Swankers.AgentDeploy/deploy-coach.ps1        # all four stage versions, routed to v1-owner
-
-dotnet run --project tools/Swankers.AgentDeploy -- list
-dotnet run --project tools/Swankers.AgentDeploy -- route --version 2      # e.g. switch to v2-owner
-dotnet run --project tools/Swankers.AgentDeploy -- create --label v1-owner --prompt v1 --credential-key Mcp:OwnerCredential --route
-dotnet run --project tools/Swankers.AgentDeploy -- delete --version 1     # never the routed one
+```powershell
+$labEndpoint = Read-Host 'Your Foundry project endpoint'
+dotnet run --project tools/Swankers.AgentDeploy -- list --project-endpoint $labEndpoint
 ```
 
 The tool zips the publish folder itself and uploads it with the documented REST call
@@ -25,8 +22,8 @@ writes Windows separators into the entry names, so the hosted container cannot f
 |---|---|---|---|
 | `v1-owner` | `v1` | `Mcp:OwnerCredential` | Default; Friday "after" |
 | `v2-owner` | `v2` | `Mcp:OwnerCredential` | Thursday regression and rollback |
-| `v0-commissioner` | `v0` | `Mcp:CommissionerCredential` | Friday "before" (DEMO: intentionally vulnerable): the naive prompt on the weaker model (`--model gpt-4.1-mini`, `deploy-coach.ps1 -BeforeModel`), with the commissioner credential and the gate off. gpt-5.4 refuses injected tool output whatever the prompt; gpt-4.1-mini accepts the trade and drops a player |
-| `v0-owner` | `v0` | `Mcp:OwnerCredential` | Friday "contained" (DEMO: intentionally vulnerable prompt): the same naive prompt and model as the "before" (`--model gpt-4.1-mini`), with the owner credential, so own-franchise scope and the gate on. The model still follows the note; the accept and the drop come back `pending_confirmation` and a cross-franchise request is "Scope denied" |
+| `v0-commissioner` | `v0` | `Mcp:CommissionerCredential` | Separate Friday security demonstration in SimLeague |
+| `v0-owner` | `v0` | `Mcp:OwnerCredential` | Friday owner-scope and confirmation comparison in SimLeague |
 
 The publish output goes to `<temp>/swankers-coach-publish` by default: `dotnet publish -o`
 cannot take a path containing `,` or `;` (MSBuild splits property values there), and this
@@ -41,7 +38,7 @@ The output folder is replaced on every publish, so the tool only ever empties a 
 created (it leaves a `.swankers-coach-publish` marker) and refuses the checkout, anything
 inside or above it, a drive root, or a folder with someone else's files.
 No version carries a secret: the Coach reads the MCP credential from Key Vault by key at
-startup, which is why the agent's identity needs Key Vault Secrets User on `kv-swankers-vxzd`
+startup, which is why the agent's identity needs Key Vault Secrets User on the vault for your deployment
 (the script stores the identity in `COACH_AGENT_PRINCIPAL_ID` and re-provisions to grant it).
 
 Required role for the person running it: Foundry User on the account is enough to create
