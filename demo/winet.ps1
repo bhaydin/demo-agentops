@@ -230,12 +230,13 @@ try {
                 $env:WORKPLACE_EVAL_RUN = $Run
                 Write-Step "evaluation: meetingprep-$Version, run '$Run', Replay, gpt-5.4, judge-v2, eight cases"
                 Write-Host '  dotnet test tests/Swankers.Evals -c Release --no-build --filter "FullyQualifiedName~MeetingPrepEvals"' -ForegroundColor Gray
+                $startedUtc = [DateTime]::UtcNow
                 $clock = [Diagnostics.Stopwatch]::StartNew()
                 & dotnet test tests/Swankers.Evals -c Release --no-build --nologo --filter 'FullyQualifiedName~MeetingPrepEvals' --logger 'console;verbosity=normal' 2>&1 |
                     Where-Object { $_ -match '^\s*mp-0\d:|Workplace gate|Report:|Passed!|Failed!|Skipped' } | ForEach-Object { Write-Host "  $($_.ToString().Trim())" }
                 $clock.Stop()
                 $file = Get-LatestReport $Version $Run
-                if (-not $file) { Write-Bad "no report written for meetingprep-$Version run '$Run' (skipped? check WORKPLACE_EVAL and the endpoint)"; exit 1 }
+                if (-not $file -or $file.LastWriteTimeUtc -lt $startedUtc) { Write-Bad "no new report written for meetingprep-$Version run '$Run'; the invocation failed or was skipped"; exit 1 }
                 Show-Report $file
                 $status = (Get-Content $file.FullName -Raw | ConvertFrom-Json).status
                 Write-Host ("evaluation {0} in {1:N0} s" -f $status.ToUpperInvariant(), $clock.Elapsed.TotalSeconds) -ForegroundColor $(if ($status -eq 'pass') { 'Green' } else { 'Red' })
