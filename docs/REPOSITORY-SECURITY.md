@@ -5,22 +5,14 @@ not grant write access. `bhaydin` is the sole repository administrator and code 
 
 ## Main branch
 
-Two active GitHub rulesets apply to `refs/heads/main`:
+Two GitHub rulesets govern the `main` branch.
 
-- **main - required checks and history** requires a PR, resolved conversations, and the
-  `build` check from GitHub Actions (integration 15368), with the branch up to date.
-  Force pushes and deletion are blocked. This ruleset has **no bypass actors**, including
-  administrators. The build includes the model-free tests and no-MFL-import guard.
-- **main - maintainer review** requires one approval, code-owner review, dismissal of
-  stale reviews, and approval of the latest push by someone other than its author.
-  `.github/CODEOWNERS` assigns every path to `@bhaydin`, including workflows, eval
-  thresholds, infrastructure, and CODEOWNERS itself.
+- **main - required checks and history** is always active. Every change goes through a PR with resolved conversations and a passing `build` check from GitHub Actions (integration 15368) on an up-to-date branch. It blocks force pushes and branch deletion for all users, including administrators.
+- **main - maintainer review** is disabled when the setup script verifies that `bhaydin` is the only writer and has administrator access. With additional writers, or when the script cannot confirm sole-writer access, it activates the existing requirement for one code-owner approval and approval of the latest push. The active rule retains the PR-only administrator exception. [CODEOWNERS](../.github/CODEOWNERS)
 
-GitHub does not let authors approve their own PRs. The sole administrator therefore has
-a **PR-only review bypass** for owner-authored changes. This is an explicit maintainer
-merge decision; it cannot bypass the separate required-checks ruleset or permit direct
-pushes. Additional administrators would inherit this review bypass, so granting admin
-access changes the trust boundary. Never bypass review for an uninspected contribution.
+GitHub reserves approving reviews for someone other than the PR author. As the sole writer, review the changes, mark the PR ready, wait for the required build and merge it from the PR page. The merge records your decision.
+
+Before granting anyone else write access, set **main - maintainer review** to **Active** in the repository ruleset settings. After the grant, rerun the setup script and verify the review rule stays active. GitHub does not rerun the script when collaborator permissions change.
 
 ## GitHub Actions and Azure
 

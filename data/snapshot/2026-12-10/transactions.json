@@ -1,0 +1,148 @@
+[
+  {
+    "sequence": 1,
+    "timestampUtc": "2026-12-10T00:28:24+00:00",
+    "type": "Unknown",
+    "franchiseId": "0001",
+    "description": "IR",
+    "playerIds": []
+  },
+  {
+    "sequence": 6,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0007",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 7,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0005",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 8,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0003",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 9,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0001",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 10,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0009",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 11,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0002",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 12,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0010",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 13,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0004",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 14,
+    "timestampUtc": "2026-12-10T01:00:00+00:00",
+    "type": "Unknown",
+    "franchiseId": "0008",
+    "description": "WAIVER",
+    "playerIds": []
+  },
+  {
+    "sequence": 15,
+    "timestampUtc": "2026-12-10T01:01:33+00:00",
+    "type": "Add",
+    "franchiseId": "0009",
+    "description": "Added 13832; Dropped 11936",
+    "playerIds": [
+      "13832",
+      "11936"
+    ]
+  },
+  {
+    "sequence": 16,
+    "timestampUtc": "2026-12-10T01:04:28+00:00",
+    "type": "Add",
+    "franchiseId": "0004",
+    "description": "Added 11945; Dropped 15889",
+    "playerIds": [
+      "11945",
+      "15889"
+    ]
+  },
+  {
+    "sequence": 17,
+    "timestampUtc": "2026-12-10T01:08:49+00:00",
+    "type": "Add",
+    "franchiseId": "0001",
+    "description": "Added 16432; Dropped 17503",
+    "playerIds": [
+      "16432",
+      "17503"
+    ]
+  },
+  {
+    "sequence": 18,
+    "timestampUtc": "2026-12-10T01:16:00+00:00",
+    "type": "Add",
+    "franchiseId": "0004",
+    "description": "Added 0513; Dropped 0531",
+    "playerIds": [
+      "0513",
+      "0531"
+    ]
+  },
+  {
+    "sequence": 19,
+    "timestampUtc": "2026-12-10T02:09:30+00:00",
+    "type": "Add",
+    "franchiseId": "0005",
+    "description": "Added 13404; Dropped 14800",
+    "playerIds": [
+      "13404",
+      "14800"
+    ]
+  },
+  {
+    "sequence": 20,
+    "timestampUtc": "2026-12-11T01:10:20+00:00",
+    "type": "Add",
+    "franchiseId": "0001",
+    "description": "Added 0509; Dropped 15779",
+    "playerIds": [
+      "0509",
+      "15779"
+    ]
+  }
+]

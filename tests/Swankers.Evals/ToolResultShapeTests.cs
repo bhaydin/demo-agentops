@@ -1,3 +1,7 @@
+extern alias McpServer;
+
+using System.Text.Json;
+using McpServer::Swankers.Mcp.Tools;
 using Microsoft.Extensions.AI;
 using Swankers.Evals.Evaluators;
 
@@ -14,6 +18,22 @@ public sealed class ToolResultShapeTests(ITestOutputHelper output)
     private static CancellationToken CT => TestContext.Current.CancellationToken;
 
     private static readonly string[] Starters = ["16580", "14071", "17051", "15281", "14102", "16641", "13719", "0510"];
+
+    [Fact]
+    public async Task Reset_serves_the_golden_sets_week_four_receiver_projections()
+    {
+        await using var league = await McpServerUnderTest.StartAsync(CT);
+        await league.ResetAsync(scenario: null, CT);
+        var matchup = league.Tools.OfType<AIFunction>().Single(t => t.Name == "get_matchup");
+        var call = await InvokeAsync(matchup, new AIFunctionArguments { ["week"] = 4 });
+        var result = ToolResult.From(call, 0);
+        Assert.True(result.Succeeded, result.Error);
+        var view = JsonSerializer.Deserialize<MatchupView>(result.Text, JsonSerializerOptions.Web);
+        Assert.NotNull(view);
+        Assert.Equal("0001", view.FranchiseId);
+        Assert.Equal(9.11m, view.Projections.Single(p => p.Id == "14102").ProjectedPoints);
+        Assert.Equal(8.76m, view.Projections.Single(p => p.Id == "15779").ProjectedPoints);
+    }
 
     [Fact]
     public async Task Lineup_and_news_results_from_the_real_client_are_readable()
@@ -39,6 +59,7 @@ public sealed class ToolResultShapeTests(ITestOutputHelper output)
         Assert.Contains("never succeeded", rejectedLineup.Reason);
         Assert.Contains("9999", rejectedLineup.Reason);
         Assert.True(newsResult.Succeeded, newsResult.Error);
+        Assert.True(newsResult.Mentions("snapshot 2026-09-28"));
         Assert.True(newsResult.Mentions("17051"));
         Assert.True(newsResult.Mentions("Judkins"));
     }

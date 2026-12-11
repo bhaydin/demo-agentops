@@ -1,0 +1,2912 @@
+[
+  {
+    "playerId": "10514",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "11317",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "11348",
+    "status": "RETIRED",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "11640",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "11644",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "11671",
+    "status": "Questionable",
+    "details": "Achilles",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "11675",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "11768",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "11938",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "12219",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "12221",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "12229",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "12234",
+    "status": "Questionable",
+    "details": "Illness",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "12263",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "12323",
+    "status": "IR",
+    "details": "Groin",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "12325",
+    "status": "IR",
+    "details": "Calf",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "12610",
+    "status": "Out",
+    "details": "Coach\u0027s Decision",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "12698",
+    "status": "Questionable",
+    "details": "Toe",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "12764",
+    "status": "IR",
+    "details": "Achilles",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "12772",
+    "status": "IR",
+    "details": "Elbow",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "12801",
+    "status": "Suspended",
+    "details": "Suspension",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "12923",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "12988",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13113",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13143",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13146",
+    "status": "IR-R",
+    "details": "Foot",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "13163",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13192",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13198",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13201",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13216",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13224",
+    "status": "Questionable",
+    "details": "Knee - ACL",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13230",
+    "status": "IR",
+    "details": "Quadriceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13246",
+    "status": "IR",
+    "details": "Groin",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "13266",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13284",
+    "status": "Questionable",
+    "details": "Elbow",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13294",
+    "status": "IR-R",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13308",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13414",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13418",
+    "status": "IR",
+    "details": "Lower Leg",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13427",
+    "status": "Questionable",
+    "details": "Illness",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "13434",
+    "status": "IR",
+    "details": "Achilles",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13470",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13593",
+    "status": "IR",
+    "details": "Thumb",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "13633",
+    "status": "IR",
+    "details": "Knee - Meniscus",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "13634",
+    "status": "Questionable",
+    "details": "Calf",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13638",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13641",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13652",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13674",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13676",
+    "status": "IR",
+    "details": "Achilles",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13682",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13683",
+    "status": "IR",
+    "details": "Quadriceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13693",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13697",
+    "status": "IR",
+    "details": "Chest",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13700",
+    "status": "IR-PUP",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "13702",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13714",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "13715",
+    "status": "IR",
+    "details": "Wrist",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13723",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13748",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13750",
+    "status": "IR",
+    "details": "Groin",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "13763",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13767",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13769",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13770",
+    "status": "Questionable",
+    "details": "Back",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13777",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13785",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13806",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13810",
+    "status": "IR",
+    "details": "Triceps",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "13839",
+    "status": "IR",
+    "details": "Biceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13919",
+    "status": "Questionable",
+    "details": "Leg",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13926",
+    "status": "Questionable",
+    "details": "Chest",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "13927",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Jan 11, 2027"
+  },
+  {
+    "playerId": "13933",
+    "status": "IR",
+    "details": "Triceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "13952",
+    "status": "Questionable",
+    "details": "Illness",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "13959",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14057",
+    "status": "IR",
+    "details": "Elbow",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14060",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14062",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14067",
+    "status": "IR",
+    "details": "Elbow",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14071",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14073",
+    "status": "Questionable",
+    "details": "Finger",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14104",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "14109",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14112",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14127",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "14136",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14141",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14162",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14171",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14205",
+    "status": "Questionable",
+    "details": "Leg",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14209",
+    "status": "IR",
+    "details": "Biceps",
+    "expectedReturn": "Jan 17, 2027"
+  },
+  {
+    "playerId": "14212",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14221",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14225",
+    "status": "Questionable",
+    "details": "Back",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14249",
+    "status": "Out",
+    "details": "Shoulder",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14254",
+    "status": "Questionable",
+    "details": "Calf",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14257",
+    "status": "IR-PUP",
+    "details": "Quadriceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14270",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14292",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14328",
+    "status": "IR",
+    "details": "Wrist",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "14370",
+    "status": "IR",
+    "details": "Pectoral",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14420",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "14452",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14486",
+    "status": "IR",
+    "details": "Abdomen",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14503",
+    "status": "IR",
+    "details": "Knee - MCL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14555",
+    "status": "IR",
+    "details": "Achilles",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14590",
+    "status": "IR",
+    "details": "Groin",
+    "expectedReturn": "Jan 16, 2027"
+  },
+  {
+    "playerId": "14783",
+    "status": "IR",
+    "details": "Calf",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14789",
+    "status": "IR",
+    "details": "Toe",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14797",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14798",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14817",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14823",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "14832",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "14833",
+    "status": "Questionable",
+    "details": "Hip",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14845",
+    "status": "Questionable",
+    "details": "Knee - ACL",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "14867",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14887",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "14890",
+    "status": "Questionable",
+    "details": "Biceps",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14893",
+    "status": "IR",
+    "details": "Back",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "14899",
+    "status": "IR",
+    "details": "Knee - MCL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14900",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14909",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14926",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14930",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "14943",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "14956",
+    "status": "IR-R",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14957",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "14997",
+    "status": "Out",
+    "details": "Thigh",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15016",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15049",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15051",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15117",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15173",
+    "status": "Questionable",
+    "details": "Illness",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15240",
+    "status": "IR",
+    "details": "Groin",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "15241",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15244",
+    "status": "Questionable",
+    "details": "Wrist",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15255",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15256",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15257",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15282",
+    "status": "Questionable",
+    "details": "Lower Back",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15293",
+    "status": "Questionable",
+    "details": "Illness",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15319",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "15329",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15332",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15339",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15341",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "15346",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15350",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15351",
+    "status": "IR-PUP",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15361",
+    "status": "IR",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15375",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 28, 2026"
+  },
+  {
+    "playerId": "15376",
+    "status": "IR",
+    "details": "Back",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15379",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15386",
+    "status": "IR",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "15396",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15397",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15398",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15404",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15423",
+    "status": "Questionable",
+    "details": "Finger",
+    "expectedReturn": "Nov 15, 2027"
+  },
+  {
+    "playerId": "15428",
+    "status": "Questionable",
+    "details": "Toe",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15431",
+    "status": "IR-R",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "15464",
+    "status": "Questionable",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "15491",
+    "status": "IR",
+    "details": "Calf",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "15604",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15676",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15694",
+    "status": "IR-R",
+    "details": "Groin",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15699",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15710",
+    "status": "Questionable",
+    "details": "Toe",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15716",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15723",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15727",
+    "status": "Questionable",
+    "details": "Back",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15730",
+    "status": "IR",
+    "details": "Knee - ACL \u002B MCL",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15738",
+    "status": "IR",
+    "details": "Hip",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15749",
+    "status": "IR-R",
+    "details": "Back",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15755",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15757",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15766",
+    "status": "Questionable",
+    "details": "Ribs",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15768",
+    "status": "IR",
+    "details": "Heel",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15777",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15782",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15787",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Jan 17, 2027"
+  },
+  {
+    "playerId": "15789",
+    "status": "Questionable",
+    "details": "Ribs",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15799",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15803",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15805",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15822",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15826",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15831",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15858",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15862",
+    "status": "Questionable",
+    "details": "Shin",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15864",
+    "status": "IR",
+    "details": "Achilles",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15866",
+    "status": "Questionable",
+    "details": "Illness",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15867",
+    "status": "IR-PUP",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15872",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "15877",
+    "status": "IR-R",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15878",
+    "status": "IR-R",
+    "details": "Toe",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15880",
+    "status": "IR",
+    "details": "Triceps",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15893",
+    "status": "IR",
+    "details": "Wrist",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15894",
+    "status": "Questionable",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15898",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15904",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "15914",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15916",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15920",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15926",
+    "status": "IR-R",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15931",
+    "status": "IR",
+    "details": "Quadriceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15942",
+    "status": "IR-R",
+    "details": "Calf",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15944",
+    "status": "IR",
+    "details": "Groin",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "15945",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15948",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15950",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15953",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "15973",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15981",
+    "status": "Questionable",
+    "details": "Toe",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "15984",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "15991",
+    "status": "Out",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "15995",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "15998",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16017",
+    "status": "IR",
+    "details": "Abdomen",
+    "expectedReturn": "Jan 4, 2027"
+  },
+  {
+    "playerId": "16019",
+    "status": "Questionable",
+    "details": "Back",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16036",
+    "status": "IR",
+    "details": "Knee - MCL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16037",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16054",
+    "status": "Out",
+    "details": "Ankle",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "16063",
+    "status": "IR-R",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16064",
+    "status": "IR",
+    "details": "Leg",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16075",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16077",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "16113",
+    "status": "Out",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16135",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16162",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16164",
+    "status": "IR-R",
+    "details": "Abdomen",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16165",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16167",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16184",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16192",
+    "status": "Questionable",
+    "details": "Shoulder - AC Joint",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "16193",
+    "status": "Questionable",
+    "details": "Hip",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16195",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "16197",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16204",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16206",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16211",
+    "status": "IR",
+    "details": "Knee - MCL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16215",
+    "status": "IR-PUP",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16216",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "16219",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16220",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16230",
+    "status": "Questionable",
+    "details": "Toe",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16231",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16239",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Dec 28, 2026"
+  },
+  {
+    "playerId": "16242",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16246",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "16253",
+    "status": "Questionable",
+    "details": "Achilles",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16256",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16261",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16265",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16271",
+    "status": "Questionable",
+    "details": "Calf",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16273",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16280",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16290",
+    "status": "IR",
+    "details": "Achilles",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16298",
+    "status": "IR",
+    "details": "Pectoral",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16299",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16302",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16309",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16312",
+    "status": "IR",
+    "details": "Concussion",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16315",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16338",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16351",
+    "status": "IR",
+    "details": "Kneecap",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "16352",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16364",
+    "status": "IR",
+    "details": "Wrist",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16379",
+    "status": "Questionable",
+    "details": "Achilles",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16393",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16422",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16425",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16432",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16444",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16461",
+    "status": "IR",
+    "details": "Concussion",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16492",
+    "status": "Out",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16513",
+    "status": "Questionable",
+    "details": "Hip",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16527",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "16529",
+    "status": "Questionable",
+    "details": "Ribs",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16580",
+    "status": "Out",
+    "details": "Lower Leg",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16583",
+    "status": "IR",
+    "details": "Shoulder - AC Joint",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "16594",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16608",
+    "status": "IR",
+    "details": "Knee - MCL",
+    "expectedReturn": "Dec 25, 2026"
+  },
+  {
+    "playerId": "16615",
+    "status": "Questionable",
+    "details": "Heel",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16622",
+    "status": "IR",
+    "details": "Knee - PCL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16625",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16631",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16633",
+    "status": "IR",
+    "details": "Back",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16634",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16635",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16636",
+    "status": "Questionable",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16639",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16641",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16645",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16648",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "16654",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16656",
+    "status": "Out",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16661",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16664",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16671",
+    "status": "Suspended",
+    "details": "Personal",
+    "expectedReturn": "Dec 25, 2026"
+  },
+  {
+    "playerId": "16679",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16684",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16688",
+    "status": "IR-PUP",
+    "details": "Pectoral",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "16690",
+    "status": "Questionable",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16695",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16696",
+    "status": "IR",
+    "details": "Achilles",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16701",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16706",
+    "status": "IR-PUP",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16711",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16714",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16725",
+    "status": "IR",
+    "details": "Forearm",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "16728",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16730",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16733",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16738",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "16740",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16743",
+    "status": "IR",
+    "details": "Biceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16747",
+    "status": "IR-R",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16757",
+    "status": "Doubtful",
+    "details": "Knee - MCL",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16765",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16774",
+    "status": "Out",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16780",
+    "status": "IR",
+    "details": "Pectoral",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16793",
+    "status": "IR",
+    "details": "Groin",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16800",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16810",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16816",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16834",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16836",
+    "status": "IR",
+    "details": "Leg",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16854",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16858",
+    "status": "IR-PUP",
+    "details": "Leg",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16865",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "16869",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "16870",
+    "status": "Questionable",
+    "details": "Knee - MCL",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "16894",
+    "status": "IR",
+    "details": "Pectoral",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "16900",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "16928",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17001",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17011",
+    "status": "Questionable",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17016",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17032",
+    "status": "IR",
+    "details": "Knee - Meniscus",
+    "expectedReturn": "Jan 17, 2027"
+  },
+  {
+    "playerId": "17039",
+    "status": "Out",
+    "details": "Shoulder - AC Joint",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "17043",
+    "status": "IR",
+    "details": "Illness",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "17045",
+    "status": "Questionable",
+    "details": "Calf",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17049",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "17051",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17052",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "17059",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17072",
+    "status": "Questionable",
+    "details": "Back",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17075",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17080",
+    "status": "IR",
+    "details": "Toe",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17083",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17086",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17088",
+    "status": "Questionable",
+    "details": "Groin",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17091",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17103",
+    "status": "Questionable",
+    "details": "Groin",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17104",
+    "status": "Out",
+    "details": "Knee",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "17107",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17108",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17111",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17112",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17116",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "17119",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17121",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17122",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17123",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17127",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17129",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "17134",
+    "status": "Out",
+    "details": "Coach\u0027s Decision",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "17137",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17147",
+    "status": "IR",
+    "details": "Lower Leg",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17148",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17152",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17159",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "17161",
+    "status": "IR",
+    "details": "Knee - MCL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17166",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "17169",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17170",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 25, 2026"
+  },
+  {
+    "playerId": "17171",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17175",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17177",
+    "status": "IR",
+    "details": "Knee - MCL",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "17178",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17179",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17184",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17186",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17188",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17194",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17196",
+    "status": "IR",
+    "details": "Biceps",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17202",
+    "status": "Questionable",
+    "details": "Groin",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17206",
+    "status": "IR-R",
+    "details": "Achilles",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17208",
+    "status": "IR",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17215",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17216",
+    "status": "IR-PUP",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17217",
+    "status": "IR-NFI",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17219",
+    "status": "Questionable",
+    "details": "Elbow",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17222",
+    "status": "IR-R",
+    "details": "Groin",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17225",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 14, 2026"
+  },
+  {
+    "playerId": "17227",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17228",
+    "status": "IR",
+    "details": "Calf",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17232",
+    "status": "Out",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17253",
+    "status": "IR",
+    "details": "Foot",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17257",
+    "status": "IR-R",
+    "details": "Groin",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17259",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17261",
+    "status": "IR",
+    "details": "Knee - Meniscus",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17282",
+    "status": "Out",
+    "details": "Coach\u0027s Decision",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17303",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17337",
+    "status": "IR",
+    "details": "Wrist",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "17351",
+    "status": "IR",
+    "details": "Forearm",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17360",
+    "status": "Out",
+    "details": "Groin",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17382",
+    "status": "Out",
+    "details": "Foot",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17394",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17400",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17415",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17417",
+    "status": "Out",
+    "details": "Coach\u0027s Decision",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "17424",
+    "status": "Questionable",
+    "details": "Hip",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17449",
+    "status": "Questionable",
+    "details": "Shoulder",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17466",
+    "status": "Questionable",
+    "details": "Back",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17472",
+    "status": "IR-R",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17473",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17475",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17479",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17481",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17484",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17489",
+    "status": "IR",
+    "details": "Neck",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17490",
+    "status": "Out",
+    "details": "Quadriceps",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17491",
+    "status": "IR",
+    "details": "Hand",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17492",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17500",
+    "status": "Questionable",
+    "details": "Quadriceps",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17501",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17507",
+    "status": "Questionable",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17509",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17512",
+    "status": "Out",
+    "details": "Knee - Meniscus",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17513",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17514",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 27, 2026"
+  },
+  {
+    "playerId": "17516",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17522",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17523",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17529",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17531",
+    "status": "RETIRED",
+    "details": "Personal",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17541",
+    "status": "Out",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17552",
+    "status": "IR",
+    "details": "Wrist",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17566",
+    "status": "IR-NFI",
+    "details": "Personal",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17569",
+    "status": "Questionable",
+    "details": "Knee",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17573",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17574",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17585",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17587",
+    "status": "Questionable",
+    "details": "Ankle",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17594",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17596",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17608",
+    "status": "Out",
+    "details": "Coach\u0027s Decision",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17609",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "17612",
+    "status": "IR",
+    "details": "Knee - Meniscus",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17613",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17617",
+    "status": "IR",
+    "details": "Hamstring",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17625",
+    "status": "IR-R",
+    "details": "Ankle",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17628",
+    "status": "Questionable",
+    "details": "Achilles",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17630",
+    "status": "IR",
+    "details": "Shoulder",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "17647",
+    "status": "IR",
+    "details": "Knee - ACL",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17655",
+    "status": "IR",
+    "details": "Calf",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "17656",
+    "status": "IR-R",
+    "details": "Neck",
+    "expectedReturn": "Dec 19, 2026"
+  },
+  {
+    "playerId": "17663",
+    "status": "IR-NFI",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17672",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17674",
+    "status": "IR",
+    "details": "Wrist",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17677",
+    "status": "Questionable",
+    "details": "Concussion",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17681",
+    "status": "IR",
+    "details": "Pectoral",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17686",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17687",
+    "status": "IR-R",
+    "details": "Upper Body",
+    "expectedReturn": "Dec 20, 2026"
+  },
+  {
+    "playerId": "17690",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17695",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "17698",
+    "status": "Out",
+    "details": "Undisclosed",
+    "expectedReturn": "Jan 3, 2027"
+  },
+  {
+    "playerId": "17708",
+    "status": "Questionable",
+    "details": "Illness",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17710",
+    "status": "IR",
+    "details": "Knee",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17718",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "17737",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17738",
+    "status": "Questionable",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17747",
+    "status": "IR",
+    "details": "Undisclosed",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "17748",
+    "status": "Questionable",
+    "details": "Foot",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17782",
+    "status": "Out",
+    "details": "Coach\u0027s Decision",
+    "expectedReturn": "Dec 21, 2026"
+  },
+  {
+    "playerId": "17785",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Dec 17, 2026"
+  },
+  {
+    "playerId": "17808",
+    "status": "IR",
+    "details": "Ankle",
+    "expectedReturn": "Jan 10, 2027"
+  },
+  {
+    "playerId": "17816",
+    "status": "Suspended",
+    "details": "Personal",
+    "expectedReturn": "Dec 13, 2026"
+  },
+  {
+    "playerId": "17829",
+    "status": "Out",
+    "details": "Undisclosed",
+    "expectedReturn": "Feb 15, 2027"
+  },
+  {
+    "playerId": "9694",
+    "status": "Questionable",
+    "details": "Neck",
+    "expectedReturn": "Jan 3, 2027"
+  }
+]

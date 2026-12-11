@@ -59,7 +59,8 @@ public sealed class McpServerUnderTest : IAsyncDisposable
             b.UseSetting("Mcp:CommissionerCredential", "commissioner-" + Guid.NewGuid().ToString("N"));
             b.UseSetting("Mcp:DemoAdminKey", adminKey);
             b.UseSetting("Mcp:OwnerFranchiseId", OwnerFranchiseId);
-            b.UseSetting("Mcp:SnapshotRoot", Path.Combine(repoRoot, "data", "snapshot"));
+            b.UseSetting("Mcp:SnapshotRoot", Path.Combine(AppContext.BaseDirectory, "football-fixture"));
+            b.UseSetting("Mfl:ApiKey", string.Empty); // Injury checks use the same snapshot as the golden answers.
             b.UseSetting("Mcp:ScenarioRoot", Path.Combine(repoRoot, "data", "demo"));
             b.UseSetting("Mcp:StateDirectory", Path.Combine(stateRoot, "sim"));
         });

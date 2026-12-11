@@ -69,6 +69,18 @@ public sealed class CaptureService(
         WarnIfEmpty("projections", projections.Count);
         WarnIfEmpty("matchups", matchups.Count);
 
+        var playerIds = players.Select(p => p.Id).ToHashSet(StringComparer.Ordinal);
+        var capturedTransactions = transactions
+            .Where(t => t.Type is not (TransactionType.Add or TransactionType.Drop)
+                || (t.PlayerIds.Count > 0 && t.PlayerIds.All(playerIds.Contains)))
+            .ToList();
+        if (capturedTransactions.Count != transactions.Count)
+        {
+            logger.LogWarning(
+                "Excluded {Count} add/drop transactions with missing or unresolved player IDs.",
+                transactions.Count - capturedTransactions.Count);
+        }
+
         var fleecersRoster = BuildFleecersRoster(players, rosters, projections);
         var snapshot = new Snapshot(
             new SnapshotManifest(id, DateTimeOffset.UtcNow, options.Week, "mfl"),
@@ -80,7 +92,7 @@ public sealed class CaptureService(
             projections,
             weeklyResults,
             standings,
-            transactions,
+            capturedTransactions,
             PendingTrades: []);
 
         await store.SaveAsync(snapshot, cancellationToken);
@@ -89,7 +101,7 @@ public sealed class CaptureService(
             + "{Matchups} matchups, completed weeks [{Completed}], {Results} weekly results, "
             + "{Transactions} transactions, {Fleecers} Fleecers players.",
             id, snapshot.Franchises.Count, players.Count, snapshot.Rosters.Count, matchups.Count,
-            string.Join(",", completedWeeks), weeklyResults.Count, transactions.Count,
+            string.Join(",", completedWeeks), weeklyResults.Count, capturedTransactions.Count,
             fleecersRoster.Slots.Count);
         return id;
     }

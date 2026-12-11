@@ -35,6 +35,9 @@
   <ItemGroup>
     <Content Include="evalsettings.json" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="golden\*.jsonl" CopyToOutputDirectory="PreserveNewest" />
+    <!-- The football golden cases use the September 28 roster and projections. -->
+    <Content Include="..\..\data\snapshot\2026-09-28\*.json"
+             Link="football-fixture\2026-09-28\%(Filename)%(Extension)" CopyToOutputDirectory="PreserveNewest" />
     <!-- WorkplaceMeetingPrep cases, answer key, and gate settings: kept apart from the football golden set. -->
     <Content Include="workplace-evalsettings.json" CopyToOutputDirectory="PreserveNewest" />
     <Content Include="workplace-golden\*" CopyToOutputDirectory="PreserveNewest" />

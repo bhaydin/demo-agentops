@@ -42,6 +42,7 @@ public sealed partial class RealSnapshotTests : IDisposable
             Assert.Contains(m.AwayFranchiseId, franchiseIds);
         });
         Assert.All(snapshot.Transactions, t => Assert.Contains(t.FranchiseId, franchiseIds));
+        Assert.All(snapshot.Transactions.SelectMany(t => t.PlayerIds), id => Assert.Contains(id, playerIds));
         Assert.All(snapshot.WeeklyResults, r => Assert.Contains(r.FranchiseId, franchiseIds));
         Assert.NotEmpty(snapshot.Projections);
         Assert.Empty(snapshot.PendingTrades);

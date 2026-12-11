@@ -3,9 +3,9 @@
 .SYNOPSIS
 Apply the public repository's main-branch and Azure environment authorization gates.
 .DESCRIPTION
-Requires repository administration through gh. Does not deploy anything. The owner may
-bypass review only through a PR; build checks, PR use, force-push and deletion rules have
-no bypass. Environment self-review is allowed so the sole maintainer can run the demo,
+Requires repository administration through gh. A verified sole maintainer can merge a PR
+after the required build passes. With other writers the maintainer review ruleset is active.
+Environment self-review is allowed so the sole maintainer can run the demo,
 but skipping environment protection is disabled. See docs/REPOSITORY-SECURITY.md.
 #>
 [CmdletBinding()]
@@ -32,6 +32,35 @@ function Invoke-GitHub {
         if ($response) { return ($response | ConvertFrom-Json) }
     }
     finally { if ($file) { Remove-Item -LiteralPath $file -Force } }
+}
+
+function Get-ReviewEnforcement {
+    param($Repository)
+    if ($Repository.owner.login -ne 'bhaydin') { return 'active' }
+
+    # Only disable review after verifying every collaborator page and the owner's admin access.
+    $foundOwner = $false
+    $page = 1
+    try {
+        do {
+            $collaborators = @(Invoke-GitHub "repos/$Repo/collaborators?per_page=100&page=$page")
+            foreach ($collaborator in $collaborators) {
+                if ($collaborator.permissions.push -isnot [bool]) { return 'active' }
+                if ($collaborator.permissions.push) {
+                    if ($collaborator.login -ne $Repository.owner.login -or $collaborator.id -ne $Repository.owner.id -or
+                        $collaborator.permissions.admin -isnot [bool] -or -not $collaborator.permissions.admin) { return 'active' }
+                    $foundOwner = $true
+                }
+            }
+            $page++
+        } while ($collaborators.Count -eq 100)
+    }
+    catch {
+        Write-Warning 'Could not verify repository writers. Keeping the maintainer review requirement active.'
+        return 'active'
+    }
+    if ($foundOwner) { return 'disabled' }
+    return 'active'
 }
 
 $repoInfo = Invoke-GitHub "repos/$Repo"
@@ -68,9 +97,8 @@ $reviewParameters.require_code_owner_review = $true
 $reviewParameters.require_last_push_approval = $true
 $review = @{
     name = 'main - maintainer review'
-    target = 'branch'; enforcement = 'active'; conditions = $conditions
-    # RepositoryRole 5 is the repository administrator (currently only @bhaydin).
-    # This bypass permits the sole maintainer to merge their own PR, never a direct push.
+    target = 'branch'; enforcement = (Get-ReviewEnforcement $repoInfo); conditions = $conditions
+    # The review exception for repository administrators applies only through a PR.
     bypass_actors = @(@{ actor_type = 'RepositoryRole'; actor_id = 5; bypass_mode = 'pull_request' })
     rules = @(@{ type = 'pull_request'; parameters = $reviewParameters })
 }
@@ -81,7 +109,7 @@ foreach ($policy in @($integrity, $review)) {
         Invoke-GitHub "repos/$Repo/rulesets/$($match[0].id)" PUT $policy | Out-Null
     }
     else { Invoke-GitHub "repos/$Repo/rulesets" POST $policy | Out-Null }
-    Write-Host "Enforced $($policy.name)"
+    Write-Host "$($policy.name) enforcement is $($policy.enforcement)"
 }
 
 foreach ($name in @($Environment, $EvalsEnvironment)) {

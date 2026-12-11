@@ -59,6 +59,39 @@ public sealed class CaptureServiceTests : IDisposable
     }
 
     [Fact]
+    public async Task Capture_excludes_add_drop_records_with_missing_or_unresolved_players()
+    {
+        var seed = SyntheticSnapshot.Build();
+        var timestamp = DateTimeOffset.UnixEpoch;
+        var reader = new FakeSnapshotReader
+        {
+            Franchises = [.. seed.Franchises.Where(f => !f.IsSimOnly)],
+            Players = [.. seed.Players],
+            Rosters = [.. seed.Rosters.Where(r => r.FranchiseId != "0099")],
+            Standings = [.. seed.Standings],
+            Transactions =
+            [
+                new Transaction(1, timestamp, TransactionType.Add, "0001", "Added 1001; Dropped 1002", ["1001", "1002"]),
+                new Transaction(2, timestamp, TransactionType.Add, "0001", "Added 1; Dropped 1001_0000", ["1", "1001_0000"]),
+                new Transaction(3, timestamp, TransactionType.Drop, "0001", "Dropped unknown", ["1001", "unknown"]),
+                new Transaction(4, timestamp, TransactionType.Add, "0001", "Added", []),
+                new Transaction(5, timestamp, TransactionType.Unknown, "0001", "WAIVER", []),
+                new Transaction(6, timestamp, TransactionType.Drop, "0001", "Dropped 1002", ["1002"]),
+            ],
+        };
+        var store = new SnapshotStore(_root);
+        var service = new CaptureService(
+            reader, store, new CaptureOptions { Week = 4, SnapshotId = "2026-09-28" },
+            NullLogger<CaptureService>.Instance);
+
+        var snapshot = await store.LoadAsync(await service.CaptureAsync(CT), CT);
+
+        Assert.NotNull(snapshot);
+        Assert.Equal([1L, 5L, 6L], snapshot.Transactions.Select(t => t.Sequence));
+        Assert.Equal(["1001", "1002"], snapshot.Transactions[0].PlayerIds);
+    }
+
+    [Fact]
     public async Task Capture_fails_and_saves_nothing_when_essential_data_is_empty()
     {
         // Codex Phase 1 review #4: an error payload parsed as empty data must not become a snapshot.
